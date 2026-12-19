@@ -5,7 +5,7 @@ Este roadmap distingue o que está **aprovado** do que está apenas **previsto p
 | Camada | Temas | Estado |
 | --- | --- | --- |
 | 00 — Project Discovery & Interview | 00.1 Entrada e entrevista; 00.2 Descoberta proporcional; 00.3 Toolbox; 00.4 Right-Sized Engineering; 00.5 Documentação; 00.6 Checklists | **6/6 aprovados** |
-| 01 — Engineering Governance | 01.1 Papéis e responsabilidades; 01.2 Autonomia e aprovação; 01.3 Hierarquia das instruções; 01.4 Gestão de mudanças; 01.5 Contexto e conhecimento; 01.6 Checklist | **Pendente** |
+| 01 — Engineering Governance | 01.1 Specialized Agents; 01.2 Bounded Autonomy; 01.3 Hierarquia de instruções; 01.4 Change Control; 01.5 Context & Handoff; 01.6 Distributed Verification | **6/6 aprovados** |
 | 02 — Engineering & Design Standards | Clean Code, arquitetura, frontend, backend, dados, segurança, design system, UX e testes | **Pendente** |
 | 03 — Agent Toolbox & Workflows | Skills, templates de tarefas, prompts reutilizáveis e ciclos operacionais | **Pendente** |
 | 04 — Quality Assurance & Delivery | Gates técnicos, CI, revisão de código, validação visual e release | **Pendente** |
@@ -21,6 +21,6 @@ Este roadmap distingue o que está **aprovado** do que está apenas **previsto p
 
 ## Próxima discussão
 
-**Camada 01 — Engineering Governance**: definir os limites da autonomia dos agentes, os papéis, a hierarquia de instruções e o modo de gerir alterações sem quebrar compromissos anteriores.
+**Camada 02 — Engineering & Design Standards**: discutir as regras verificáveis de código, arquitetura, frontend, backend, dados, segurança, acessibilidade, UI/UX e testes. Cada subtema continua por aprovar.
 
 Não há implementação de standards ainda não aprovados.
