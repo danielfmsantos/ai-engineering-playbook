@@ -4,7 +4,7 @@
 
 Playbook pessoal e público para orientar o desenvolvimento de software assistido por agentes de IA. Reúne decisões, processos, standards, toolboxes, templates e verificações para produzir soluções adequadas ao problema, com código sustentável e consistência de UI/UX.
 
-**Estado:** Camada 00 aprovada (6 decisões). Camadas seguintes em planeamento.  
+**Estado:** Camadas 00 e 01 aprovadas (12 decisões). Camadas 02–04 em planeamento.  
 **Idioma de referência:** português de Portugal (pt-PT); nomes técnicos e identificadores podem estar em inglês.
 
 ## Objetivo
@@ -23,12 +23,12 @@ Este repositório documenta **como trabalhar**. Cada projeto mantém a sua próp
 | Camada | Âmbito | Estado |
 | --- | --- | --- |
 | 00 — Project Discovery & Interview | Entrevista, toolbox, complexidade, documentação e gates | **Aprovada** |
-| 01 — Engineering Governance | Papéis, autonomia, instruções e gestão de mudanças | Por discutir |
+| 01 — Engineering Governance | Papéis especializados, autonomia, hierarquia, mudanças, contexto e gates | **Aprovada** |
 | 02 — Engineering & Design Standards | Código, arquitetura, segurança, dados e UI/UX | Por discutir |
 | 03 — Agent Toolbox & Workflows | Skills, prompts e processos de execução | Por discutir |
 | 04 — Quality Assurance & Delivery | Verificações técnicas, revisões e entrega | Por discutir |
 
-Ver [ROADMAP.md](ROADMAP.md) e a [especificação da Camada 00](playbook/00-project-discovery.md).
+Ver [ROADMAP.md](ROADMAP.md), [Camada 00](playbook/00-project-discovery.md) e [Camada 01](playbook/01-engineering-governance.md).
 
 ## Começar um projeto com este Playbook
 
@@ -60,19 +60,25 @@ Decisões aprovadas: [DECISIONS.md](decisions/DECISIONS.md). Uma decisão só mu
 ├── ROADMAP.md
 ├── LICENSE
 ├── playbook/
-│   └── 00-project-discovery.md
+│   ├── 00-project-discovery.md
+│   └── 01-engineering-governance.md
 ├── decisions/
 │   └── DECISIONS.md
 ├── toolboxes/
 │   └── README.md
 ├── checklists/
 │   ├── project-start.md
-│   └── discovery-complete.md
+│   ├── discovery-complete.md
+│   └── governance.md
 └── templates/
     ├── project-brief.md
     ├── requirements.md
     └── decision-record.md
 ```
+
+## Governação dos agentes
+
+A [Camada 01](playbook/01-engineering-governance.md) define agentes especializados, autonomia proporcional ao risco, fontes canónicas, controlo de alterações e handoffs rastreáveis. Usar a [checklist de governação](checklists/governance.md) apenas nos controlos aplicáveis. Os [templates de contexto](templates/agent-context.md) e [handoff](templates/agent-handoff.md) não exigem um ficheiro novo por tarefa.
 
 ## Princípios
 

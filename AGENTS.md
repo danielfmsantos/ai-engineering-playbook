@@ -8,6 +8,7 @@
 2. Identificar o âmbito exato da tarefa e distinguir decisões **Approved** de propostas.
 3. Confirmar se a tarefa pede **planeamento** ou **implementação**. Em modo de planeamento, não alterar ficheiros.
 4. Inspecionar o conteúdo existente, evitando duplicações e instruções contraditórias.
+5. Aplicar a [governação da Camada 01](playbook/01-engineering-governance.md): respeitar o papel, a autonomia e o âmbito autorizado; usar handoff e checklist apenas quando relevantes.
 
 ## Regras permanentes
 
@@ -19,7 +20,10 @@
 - Não apresentar exemplos ou recomendações como regras aprovadas, nem promover automaticamente propostas a **Approved**.
 - Não introduzir informações confidenciais num repositório público.
 - Atualizar ligações e referências cruzadas quando um ficheiro ou identificador mudar.
-- Respeitar o âmbito autorizado e não modificar partes não relacionadas.
+- Respeitar o âmbito autorizado e não modificar partes não relacionadas; evitar refactoring oportunista.
+- Distinguir execução, verificação técnica independente e aprovação do utilizador.
+- Em conflitos materiais, identificar a fonte canónica, verificar aplicabilidade e escalar sem substituir decisões silenciosamente.
+- Não declarar gates, revisões independentes ou testes como aprovados sem evidência; declarar `Blocked/Not Run` quando não executados.
 
 ## Ao entregar
 
@@ -27,5 +31,6 @@
 - Informar verificações não realizadas, impedimentos e pontos pendentes.
 - Para novas decisões, utilizar [templates/decision-record.md](templates/decision-record.md) e atualizar [decisions/DECISIONS.md](decisions/DECISIONS.md) **apenas após aprovação explícita**.
 - Para a Camada 00, seguir [playbook/00-project-discovery.md](playbook/00-project-discovery.md).
+- Para a Camada 01, seguir [playbook/01-engineering-governance.md](playbook/01-engineering-governance.md) e a [checklist](checklists/governance.md).
 
-A hierarquia detalhada de instruções, os limites de autonomia e as regras de governação são assuntos **pendentes da Camada 01**. Não os tratar como decisões já aprovadas.
+Os detalhes de implementação de skills, workflows e verificações técnicas das Camadas 02–04 continuam **pendentes de aprovação**. Não os tratar como regras já estabelecidas. O processo de governação do Playbook não se sobrepõe às regras superiores da plataforma ou da ferramenta.
