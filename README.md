@@ -4,7 +4,7 @@
 
 Playbook pessoal e público para orientar o desenvolvimento de software assistido por agentes de IA. Reúne decisões, processos, standards, toolboxes, templates e verificações para produzir soluções adequadas ao problema, com código sustentável e consistência de UI/UX.
 
-**Estado:** Camadas 00 e 01 aprovadas (12 decisões). Camadas 02–04 em planeamento.  
+**Estado:** Camadas 00, 01 e 02 aprovadas (20 decisões). Camadas 03–04 em planeamento.  
 **Idioma de referência:** português de Portugal (pt-PT); nomes técnicos e identificadores podem estar em inglês.
 
 ## Objetivo
@@ -24,11 +24,11 @@ Este repositório documenta **como trabalhar**. Cada projeto mantém a sua próp
 | --- | --- | --- |
 | 00 — Project Discovery & Interview | Entrevista, toolbox, complexidade, documentação e gates | **Aprovada** |
 | 01 — Engineering Governance | Papéis especializados, autonomia, hierarquia, mudanças, contexto e gates | **Aprovada** |
-| 02 — Engineering & Design Standards | Código, arquitetura, segurança, dados e UI/UX | Por discutir |
+| 02 — Engineering & Design Standards | Engenharia, arquitetura, perfis, dados, segurança, UI/UX e qualidade | **Aprovada** |
 | 03 — Agent Toolbox & Workflows | Skills, prompts e processos de execução | Por discutir |
 | 04 — Quality Assurance & Delivery | Verificações técnicas, revisões e entrega | Por discutir |
 
-Ver [ROADMAP.md](ROADMAP.md), [Camada 00](playbook/00-project-discovery.md) e [Camada 01](playbook/01-engineering-governance.md).
+Ver [ROADMAP.md](ROADMAP.md), [Camada 00](playbook/00-project-discovery.md), [Camada 01](playbook/01-engineering-governance.md) e [Camada 02](playbook/02-engineering-design-standards.md).
 
 ## Começar um projeto com este Playbook
 
@@ -61,15 +61,19 @@ Decisões aprovadas: [DECISIONS.md](decisions/DECISIONS.md). Uma decisão só mu
 ├── LICENSE
 ├── playbook/
 │   ├── 00-project-discovery.md
-│   └── 01-engineering-governance.md
+│   ├── 01-engineering-governance.md
+│   └── 02-engineering-design-standards.md
 ├── decisions/
 │   └── DECISIONS.md
+├── standards/
+│   └── README.md
 ├── toolboxes/
 │   └── README.md
 ├── checklists/
 │   ├── project-start.md
 │   ├── discovery-complete.md
-│   └── governance.md
+│   ├── governance.md
+│   └── engineering.md
 └── templates/
     ├── project-brief.md
     ├── requirements.md
@@ -79,6 +83,10 @@ Decisões aprovadas: [DECISIONS.md](decisions/DECISIONS.md). Uma decisão só mu
 ## Governação dos agentes
 
 A [Camada 01](playbook/01-engineering-governance.md) define agentes especializados, autonomia proporcional ao risco, fontes canónicas, controlo de alterações e handoffs rastreáveis. Usar a [checklist de governação](checklists/governance.md) apenas nos controlos aplicáveis. Os [templates de contexto](templates/agent-context.md) e [handoff](templates/agent-handoff.md) não exigem um ficheiro novo por tarefa.
+
+## Standards de engenharia
+
+A [Camada 02](playbook/02-engineering-design-standards.md) define os princípios comuns de desenvolvimento, a seleção de arquitetura, perfis tecnológicos, contratos, segurança, design e qualidade. Consultar o [catálogo de standards](standards/README.md) e aplicar apenas os controlos relevantes da [checklist de engenharia](checklists/engineering.md). O [template de perfil tecnológico](templates/technology-profile.md) não implica aprovação de uma stack ou versão concreta.
 
 ## Princípios
 

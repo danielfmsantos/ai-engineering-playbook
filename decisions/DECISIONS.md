@@ -1,6 +1,6 @@
 # Registo de decisões — AI Engineering Playbook
 
-**Estado:** 12 decisões `Approved`: Camada 00 (2026-12-18) e Camada 01 (2026-12-18 a 2026-12-19). Camadas 02–04 por discutir.
+**Estado:** 20 decisões `Approved`: Camada 00 (6), Camada 01 (6) e Camada 02 (8), aprovadas entre 2026-12-18 e 2026-12-20. Camadas 03–04 por discutir.
 
 ## Índice
 
@@ -18,6 +18,14 @@
 | DEC-01-004 | Alterações | Proportional Change Control | Approved |
 | DEC-01-005 | Contexto | Governed Knowledge & Context Handoff | Approved |
 | DEC-01-006 | Verificação | Distributed Verification & Centralized Governance | Approved |
+| DEC-02-001 | Engenharia | Universal Core + Stack-Specific Standards | Approved |
+| DEC-02-002 | Arquitetura | Architecture Principles + Adaptive Profiles | Approved |
+| DEC-02-003 | Tecnologia | Adaptive & Version-Aware Technology Profiles | Approved |
+| DEC-02-004 | Dados | Contract-First & Risk-Based Data Engineering | Approved |
+| DEC-02-005 | Segurança | Security Baseline + Risk-Adaptive Controls | Approved |
+| DEC-02-006 | UI/UX | Governed Design System + Adaptive UI Standards | Approved |
+| DEC-02-007 | Qualidade | Risk-Based Quality Engineering | Approved |
+| DEC-02-008 | Compliance | Adaptive Engineering Compliance Framework | Approved |
 
 ## DEC-00-001 — Hybrid Interview
 
@@ -138,6 +146,86 @@
 - **Decisão:** cada especialista verifica o seu domínio, o Orchestrator agrega evidências e controla os gates; o utilizador conserva aprovações reservadas.
 - **Justificação:** responsabilidade verificável com menor dependência de uma única autoavaliação.
 - **Consequências:** checklists globais e por papel, verificações objetivas, revisão independente quando exigida, gates proporcionais e relatório de governação. `Blocked/Not Run` não equivale a `Passed`; não ultrapassar controlos bloqueantes sem uma exceção admissível, expressa e documentada.
+
+## DEC-02-001 — Universal Core + Stack-Specific Standards
+
+- **Data:** 2026-12-19
+- **Estado:** Approved
+- **Contexto:** código de tecnologias diferentes exige qualidade consistente sem imposição de convenções idênticas.
+- **Alternativas consideradas:** Universal Standards; Universal Core + Stack-Specific Standards; Project-Defined Standards.
+- **Decisão:** núcleo universal obrigatório de princípios de qualidade, complementado por perfis tecnológicos pertinentes.
+- **Justificação:** consistência transversal com regras idiomáticas e adaptativas por stack.
+- **Consequências:** privilegiar legibilidade, KISS, YAGNI, DRY sensato, separação de responsabilidades, erros tratados, manutenção e testabilidade; SOLID quando adequado ao paradigma. Nenhuma tecnologia fica obrigatória.
+
+## DEC-02-002 — Architecture Principles + Adaptive Profiles
+
+- **Data:** 2026-12-20
+- **Estado:** Approved
+- **Contexto:** arquiteturas rígidas introduzem complexidade que pode não corresponder aos requisitos.
+- **Alternativas consideradas:** Standard Architecture Templates; Architecture Principles + Adaptive Profiles; Fully Project-Driven Architecture.
+- **Decisão:** arquitetura baseada em princípios universais e perfis adaptativos selecionados conforme o contexto.
+- **Justificação:** estrutura adequada ao problema, com coesão, limites claros e dependências justificadas.
+- **Consequências:** arquitetura segue requisitos; evitar camadas e abstrações especulativas; preservar arquitetura existente aprovada. Mudanças materiais exigem impacto e autorização; documentação proporcional.
+
+## DEC-02-003 — Adaptive & Version-Aware Technology Profiles
+
+- **Data:** 2026-12-20
+- **Estado:** Approved
+- **Contexto:** práticas de linguagens/frameworks variam entre versões e projetos.
+- **Alternativas consideradas:** Prescriptive Technology Standards; Adaptive & Version-Aware Technology Profiles; Minimal Technology Guidelines.
+- **Decisão:** perfis de tecnologia reutilizáveis, verificáveis, idiomáticos e conscientes da versão efetiva do projeto.
+- **Justificação:** preservar compatibilidade, manutenção e qualidade sem impor upgrades ou dependências.
+- **Consequências:** consultar versões suportadas e fontes relevantes; não mudar a stack sem justificação e aprovação aplicável; permitir exceções documentadas. Perfis específicos são criados e aprovados quando necessários, não por antecipação.
+
+## DEC-02-004 — Contract-First & Risk-Based Data Engineering
+
+- **Data:** 2026-12-20
+- **Estado:** Approved
+- **Contexto:** persistência e integrações podem criar incompatibilidades, perda de dados e complexidade indevida.
+- **Alternativas consideradas:** Prescriptive Data & API Standards; Contract-First & Risk-Based Data Engineering; Lightweight Project-Driven Data Standards.
+- **Decisão:** escolher persistência pelos requisitos; explicitar contratos nas fronteiras relevantes; gerir integridade, compatibilidade e migrações segundo o risco.
+- **Justificação:** sistemas fiáveis e interoperáveis com documentação e implementação proporcionais.
+- **Consequências:** nenhuma base de dados/API é obrigatória; validar entradas, definir formatos/erros, controlar migrações e proteger dados; ações destrutivas exigem análise, salvaguardas e aprovação aplicável.
+
+## DEC-02-005 — Security Baseline + Risk-Adaptive Controls
+
+- **Data:** 2026-12-20
+- **Estado:** Approved
+- **Contexto:** projetos de dimensões diferentes partilham princípios de segurança, mas não justificam todos o mesmo nível de controlos.
+- **Alternativas consideradas:** Strict Security & Reliability Framework; Security Baseline + Risk-Adaptive Controls; Project-Driven Security & Reliability.
+- **Decisão:** baseline de segurança e fiabilidade aplicável a todos os projetos, reforçada conforme sensibilidade, exposição, criticidade e risco.
+- **Justificação:** segurança essencial sem infraestrutura ou processos desproporcionais.
+- **Consequências:** validar fronteiras de confiança, proteger segredos, privilégios mínimos, dependências, erros e recuperação; implementar autenticação/autorização quando necessário e no local adequado; riscos relevantes não são ignorados nem aceites unilateralmente pelo agente.
+
+## DEC-02-006 — Governed Design System + Adaptive UI Standards
+
+- **Data:** 2026-12-20
+- **Estado:** Approved
+- **Contexto:** agentes diferentes podem produzir páginas visual e funcionalmente inconsistentes.
+- **Alternativas consideradas:** Strict Design System Enforcement; Governed Design System + Adaptive UI Standards; Project-Defined UI Conventions.
+- **Decisão:** identidade e componentes de UI governados, acessibilidade integrada e padrões visuais/comportamentais proporcionais ao projeto.
+- **Justificação:** uma linguagem visual por produto sem impor biblioteca formal a projetos pequenos.
+- **Consequências:** reutilizar componentes existentes; tokens semânticos quando úteis; respeitar layouts aprovados, UX, estados e acessibilidade; mudanças visuais relevantes exigem autorização e validação efetiva.
+
+## DEC-02-007 — Risk-Based Quality Engineering
+
+- **Data:** 2026-12-20
+- **Estado:** Approved
+- **Contexto:** qualidade não se resume a número de testes ou cobertura.
+- **Alternativas consideradas:** Comprehensive Quality Enforcement; Risk-Based Quality Engineering; Lightweight Quality Practices.
+- **Decisão:** testes, regressões, observabilidade e manutenção orientados pelos requisitos e riscos, com evidência real.
+- **Justificação:** confiança demonstrável no comportamento sem métricas ou ferramentas impostas arbitrariamente.
+- **Consequências:** testes determinísticos, orientados a comportamento; cobertura como indicador, não prova; logging/métricas/tracing apenas quando necessários; dívida técnica não autoriza mudanças fora do âmbito; distinguir Implemented, Verified, Approved e Delivered.
+
+## DEC-02-008 — Adaptive Engineering Compliance Framework
+
+- **Data:** 2026-12-20
+- **Estado:** Approved
+- **Contexto:** standards devem traduzir-se em verificações objetivas sem criar gates duplicados.
+- **Alternativas consideradas:** Strict Engineering Compliance; Adaptive Engineering Compliance Framework; Lightweight Engineering Review.
+- **Decisão:** checklist modular de núcleo universal, controlos por stack e controlos contextuais integrados nos gates existentes.
+- **Justificação:** aplicar apenas o que é relevante, com severidade e evidência proporcionais.
+- **Consequências:** cada controlo possui ID, fonte, aplicabilidade, severidade, validação, evidência e responsável; `Not Run` não é `Passed`; resultados informam GATE-01 a GATE-04 da Camada 01 sem duplicar gates.
 
 ## Como adicionar ou rever decisões
 
