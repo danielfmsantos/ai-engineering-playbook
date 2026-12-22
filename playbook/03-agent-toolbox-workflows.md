@@ -1,7 +1,7 @@
 # Camada 03 — Agent Toolbox & Workflows
 
 **Estado:** Approved — `DEC-03-001` a `DEC-03-007` (22/12/2026).  
-**Âmbito:** execução de agentes, tarefas, capacidades, skills, prompts e coordenação. Não substitui a [descoberta](00-project-discovery.md), a [governação](01-engineering-governance.md) ou os [standards de engenharia](02-engineering-design-standards.md). A [Camada 04](../ROADMAP.md) continua por decidir.
+**Âmbito:** execução de agentes, tarefas, capacidades, skills, prompts e coordenação. Não substitui a [descoberta](00-project-discovery.md), a [governação](01-engineering-governance.md) ou os [standards de engenharia](02-engineering-design-standards.md). A [Camada 04](04-quality-assurance-delivery.md) define QA e entrega técnica sem substituir estas regras.
 
 > **Specialized by responsibility. Adaptive in execution. Independent when required. Governed throughout.**
 
@@ -187,7 +187,7 @@ O estado `Ready`, `Verifying`, `Reviewing` ou `Delivered` não substitui resulta
 
 Em tarefas simples, confirmar contrato/âmbito, autoridade e resultados relevantes sem preencher 12 linhas artificiais. Em tarefas com várias Work Units, ativar dependências, integração e handoffs aplicáveis. Em tarefas com execução concorrente, verificar segurança dos recursos partilhados. Em operações críticas, reforçar evidências, salvaguardas e aprovações conforme os riscos reais.
 
-**A Camada 04 definirá execução de QA, CI/CD e entrega técnica quando aprovada.** Esta decisão não cria novos `GATE-*` nem antecipa ferramentas ou pipelines específicos.
+**A [Camada 04](04-quality-assurance-delivery.md) concretiza QA, CI/CD e entrega**, mantendo os quatro gates e sem impor ferramentas ou pipelines específicos por defeito.
 
 ## Consistência com as camadas anteriores
 
@@ -199,7 +199,7 @@ Em tarefas simples, confirmar contrato/âmbito, autoridade e resultados relevant
 6. Work Units não ultrapassam âmbito; paralelismo exige dependências e partilha de recursos seguros.
 7. A Camada 03 não cria novos `GATE-*` ou redefine o processo de change control.
 8. `WF-*` complementa `GOV-*` e `ENG-*`; reutilizar evidências e evitar relatórios ou gates paralelos.
-9. A Camada 04 e os seus mecanismos específicos de QA/CI/CD continuam pendentes; não antecipar aprovações.
+9. A Camada 04 define QA/CI/CD e entrega proporcional ao risco; não criar gates nem duplicar controlos.
 
 ## Referências
 

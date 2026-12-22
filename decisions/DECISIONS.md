@@ -1,6 +1,6 @@
 # Registo de decisões — AI Engineering Playbook
 
-**Estado:** 27 decisões `Approved`: Camada 00 (6), Camada 01 (6), Camada 02 (8) e Camada 03 (7 de 7). Camada 04 pendente.
+**Estado:** 34 decisões `Approved`: Camada 00 (6), Camada 01 (6), Camada 02 (8), Camada 03 (7) e Camada 04 (7). Auditoria transversal e validação prática pendentes.
 
 ## Índice
 
@@ -33,6 +33,13 @@
 | DEC-03-005 | Task Contract | Adaptive Contract-Driven Prompting | Approved |
 | DEC-03-006 | Orquestração | Adaptive Dependency-Aware Orchestration | Approved |
 | DEC-03-007 | Verificação operacional | Adaptive Evidence-Based Workflow Verification | Approved |
+| DEC-04-001 | Testes | Adaptive Risk-Based Validation Strategy | Approved |
+| DEC-04-002 | Revisão | Adaptive Risk-Based Code Review | Approved |
+| DEC-04-003 | Automação | Adaptive Capability-Based Quality Automation | Approved |
+| DEC-04-004 | CI/CD e ambientes | Adaptive Environment-Aware CI/CD | Approved |
+| DEC-04-005 | Releases | Adaptive Risk-Based Release Governance | Approved |
+| DEC-04-006 | Recuperação | Adaptive Risk-Based Regression & Recovery | Approved |
+| DEC-04-007 | Delivery assurance | Adaptive Evidence-Based Delivery Assurance | Approved |
 
 ## DEC-00-001 — Hybrid Interview
 
@@ -305,6 +312,83 @@
 - **Consequências:** checklist canónica `checklists/workflow.md` com `WF-001..012`; cada controlo aplicável identifica fonte, severidade, método, owner, evidência real e estado `Passed`, `Failed`, `Blocked/Not Run` ou `Not Applicable`. Verificações não executadas não são `Passed`; falhas bloqueantes impedem o gate correspondente, salvo exceção expressamente permitida e autorizada. Reutilizar evidência existente, documentar bloqueios e escalamentos materiais, minimizar logs sensíveis e evitar relatório autónomo por defeito.
 - **Distinção de responsabilidades:** `GOV-*` verifica autoridade e governação; `ENG-*` avalia qualidade técnica; `WF-*` avalia a execução operacional e referencia evidências existentes. Revisões independentes exigem revisor realmente separado quando aplicável.
 - **Princípio:** Verify the workflow. Preserve the contract. Trace the evidence. Govern without duplication.
+
+## DEC-04-001 — Adaptive Risk-Based Validation Strategy
+
+- **Data:** 2026-12-22
+- **Estado:** Approved
+- **Contexto:** tarefas e tecnologias diferentes não justificam uma pirâmide universal de testes nem cobertura percentual arbitrária.
+- **Alternativas consideradas:** Standardized Testing Pyramid; Adaptive Risk-Based Validation Strategy; End-to-End Driven Quality.
+- **Decisão:** escolher os tipos, profundidade e ambientes de validação segundo requisitos, critérios de aceitação, risco, arquitetura e impacto.
+- **Justificação:** testar o que importa sem exigir ferramentas ou suites desnecessárias.
+- **Consequências:** definir âmbito, risco, verificações, dados de teste, evidências e limitações de forma proporcional. Unit, integration, contract, E2E, UI, accessibility e security aplicam-se apenas quando relevantes. Não impor percentagens de cobertura; não declarar executado o que não foi testado. Aplica `DEC-02-007`, não a substitui.
+- **Princípio:** Test what matters. Match validation to risk. Automate where valuable. Prove what was verified.
+
+## DEC-04-002 — Adaptive Risk-Based Code Review
+
+- **Data:** 2026-12-22
+- **Estado:** Approved
+- **Contexto:** testes automáticos e auto-revisões não identificam todos os problemas nem garantem independência.
+- **Alternativas consideradas:** Mandatory Independent Code Review; Adaptive Risk-Based Code Review; Automation-First Code Review.
+- **Decisão:** variar a profundidade de revisão pelo risco e impacto, distinguindo Self-Check, Automated Checks e revisão independente realizada por entidade separada quando exigida.
+- **Justificação:** revisão eficaz e proporcional, sem burocracia nem independência fictícia.
+- **Consequências:** analisar âmbito, requisitos, código, arquitetura, contratos, segurança, dados, testes, UI e regressões conforme aplicabilidade; findings Blocking/Conditional/Informational com evidência, resolução e revalidação das alterações afetadas. Não introduzir refactoring fora do âmbito. Alimentar GATE-03 existente.
+- **Princípio:** Review what changed. Focus on risk. Be independent when required. Resolve findings with evidence.
+
+## DEC-04-003 — Adaptive Capability-Based Quality Automation
+
+- **Data:** 2026-12-22
+- **Estado:** Approved
+- **Contexto:** verificações automáticas são úteis, mas ferramentas e controlos variam por stack, ambiente e risco.
+- **Alternativas consideradas:** Standardized Quality Toolchain; Adaptive Capability-Based Quality Automation; Comprehensive Automation-First Quality Framework.
+- **Decisão:** selecionar verificações e providers por capacidade, aplicabilidade e risco, com configuração identificável, execução autorizada e evidência efetiva.
+- **Justificação:** automação portátil e relevante sem dependências nem pipelines universais.
+- **Consequências:** categorias possíveis incluem formatting, lint, type/compile, build, testes, segurança, dependências, segredos, contratos e acessibilidade; usar `DEC-03-003` para seleção do provider. Em REVIEW/VALIDATE preferir verificações não mutáveis; auto-fix só no âmbito autorizado. Falhas e falsos positivos tratados sem enfraquecer silenciosamente standards. Resultados não provam mais do que o check executado.
+- **Princípio:** Automate what matters. Use the right checks. Respect the environment. Trust evidence, not assumptions.
+
+## DEC-04-004 — Adaptive Environment-Aware CI/CD
+
+- **Data:** 2026-12-22
+- **Estado:** Approved
+- **Contexto:** programas locais, projetos colaborativos e sistemas críticos exigem níveis distintos de execução e isolamento.
+- **Alternativas consideradas:** Standardized CI/CD Pipeline; Adaptive Environment-Aware CI/CD; Centralized Continuous Delivery Platform.
+- **Decisão:** escolher perfis Local-Only, CI-Enabled, Managed Delivery ou Controlled/Critical segundo necessidades e riscos; usar pipelines modulares e contratos de ambiente quando relevantes.
+- **Justificação:** portabilidade sem pressupor CI/CD, cloud, containerização ou múltiplos ambientes.
+- **Consequências:** identificar runtime, configurações, identidades, permissões, dados, triggers, artefactos e evidências aplicáveis. Isolar código não confiável de segredos privilegiados; distinguir CI de delivery/deployment; controlar integridade e reprodutibilidade proporcional. Sucesso da pipeline não autoriza merge/deployment.
+- **Princípio:** Build reproducibly. Validate consistently. Isolate by risk. Automate only what adds value.
+
+## DEC-04-005 — Adaptive Risk-Based Release Governance
+
+- **Data:** 2026-12-22
+- **Estado:** Approved
+- **Contexto:** artefactos verificados não estão necessariamente autorizados, executados ou confirmados no destino.
+- **Alternativas consideradas:** Standardized Release Process; Adaptive Risk-Based Release Governance; Continuous Automated Release Management.
+- **Decisão:** Release Contracts proporcionais, artefactos e revisões identificáveis, avaliação de prontidão, autorização aplicável, disponibilização e confirmação posterior.
+- **Justificação:** permitir desde entrega local até deployment crítico, sem normalizar infraestrutura excessiva.
+- **Consequências:** distinguir Prepared, Authorized, Executed e Verified; separar release, deployment e activation; versionamento adequado ao produto, sem SemVer/tag universal. GATE-04 valida autorização **antes** da operação aplicável; conclusão posterior verifica entrega, sem criar GATE-05. Merge, publicação e operações críticas requerem aprovação ou delegação válida.
+- **Princípio:** Identify the release. Verify readiness. Authorize delivery. Confirm the outcome.
+
+## DEC-04-006 — Adaptive Risk-Based Regression & Recovery
+
+- **Data:** 2026-12-22
+- **Estado:** Approved
+- **Contexto:** rollback de código pode não recuperar dados, migrações, transações externas nem compatibilidade.
+- **Alternativas consideradas:** Standardized Rollback-First Recovery; Adaptive Risk-Based Regression & Recovery; Automated Resilience & Self-Healing.
+- **Decisão:** prevenir regressões e selecionar contenção, rollback, forward fix, restauração ou compensação de acordo com impacto, reversibilidade, integridade e autorização.
+- **Justificação:** recuperação segura e verificável sem pressupor reversão universal ou infraestrutura self-healing.
+- **Consequências:** reutilizar a estratégia de regressão da 04.1; avaliar backups e a sua recuperabilidade quando relevantes, RTO/RPO apenas se justificados, efeitos irreversíveis e compatibilidade de dados. Não executar operações destrutivas sem salvaguardas e autoridade; confirmar estado recuperado e riscos residuais.
+- **Princípio:** Prevent what matters. Detect what breaks. Recover safely. Verify the outcome.
+
+## DEC-04-007 — Adaptive Evidence-Based Delivery Assurance
+
+- **Data:** 2026-12-22
+- **Estado:** Approved
+- **Contexto:** a entrega precisa de visão consolidada de conformidade sem criar um quarto conjunto de controlos ou repetir testes.
+- **Alternativas consideradas:** Formal Delivery Compliance Framework; Adaptive Evidence-Based Delivery Assurance; Automated Compliance & Delivery Certification.
+- **Decisão:** consolidar resultados `GOV-*`, `ENG-*` e `WF-*` aplicáveis, com evidências reais ligadas a tarefa, versão, artefacto, revisões, exceções e autorizações; reutilizar `GATE-01..04`.
+- **Justificação:** rastreabilidade e segurança da decisão de entrega, sem burocracia ou certificação fictícia.
+- **Consequências:** Delivery Evidence Contract lógico e proporcional, sem ficheiro dedicado obrigatório; distinguir estado de execução, resultado de controlo e estado de entrega. Evidência deve ser autêntica, relevante, rastreável, atual e suficiente. `Failed` permanece `Failed` mesmo com exceção expressa admissível; `Blocked/Not Run` não é sucesso. GATE-04 precede operação autorizada; verificação posterior regista resultado real sem novo gate. Agregar no PR/handoff/report existente e evitar dados sensíveis.
+- **Princípio:** Consolidate evidence. Verify applicability. Respect authorization. Deliver with confidence.
 
 ## Como adicionar ou rever decisões
 
