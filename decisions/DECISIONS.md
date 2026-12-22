@@ -1,6 +1,6 @@
 # Registo de decisões — AI Engineering Playbook
 
-**Estado:** 20 decisões `Approved`: Camada 00 (6), Camada 01 (6) e Camada 02 (8), aprovadas entre 2026-12-18 e 2026-12-20. Camadas 03–04 por discutir.
+**Estado:** 26 decisões `Approved`: Camada 00 (6), Camada 01 (6), Camada 02 (8) e Camada 03 (6 de 7). **DEC-03-007 continua por aprovar**. Camada 04 pendente.
 
 ## Índice
 
@@ -26,6 +26,12 @@
 | DEC-02-006 | UI/UX | Governed Design System + Adaptive UI Standards | Approved |
 | DEC-02-007 | Qualidade | Risk-Based Quality Engineering | Approved |
 | DEC-02-008 | Compliance | Adaptive Engineering Compliance Framework | Approved |
+| DEC-03-001 | Execução | Hybrid Role-Based Execution | Approved |
+| DEC-03-002 | Lifecycle | Adaptive State-Driven Lifecycle + Governed Handoffs | Approved |
+| DEC-03-003 | Capacidades | Capability-Based Adaptive Activation | Approved |
+| DEC-03-004 | Skills | Modular Governed Skills + Progressive Disclosure | Approved |
+| DEC-03-005 | Task Contract | Adaptive Contract-Driven Prompting | Approved |
+| DEC-03-006 | Orquestração | Adaptive Dependency-Aware Orchestration | Approved |
 
 ## DEC-00-001 — Hybrid Interview
 
@@ -226,6 +232,66 @@
 - **Decisão:** checklist modular de núcleo universal, controlos por stack e controlos contextuais integrados nos gates existentes.
 - **Justificação:** aplicar apenas o que é relevante, com severidade e evidência proporcionais.
 - **Consequências:** cada controlo possui ID, fonte, aplicabilidade, severidade, validação, evidência e responsável; `Not Run` não é `Passed`; resultados informam GATE-01 a GATE-04 da Camada 01 sem duplicar gates.
+
+## DEC-03-001 — Hybrid Role-Based Execution
+
+- **Data:** 2026-12-22
+- **Estado:** Approved
+- **Contexto:** papéis especializados precisam de execução eficaz em ferramentas monoagente e multiagente sem impor infraestrutura.
+- **Alternativas consideradas:** Sequential Agent Execution; Hybrid Role-Based Execution; Native Multi-Agent Orchestration.
+- **Decisão:** ativar seletivamente papéis especializados conforme âmbito, risco e capacidades disponíveis; execução sequencial ou multiagente quando suportada e autorizada.
+- **Justificação:** especialização por responsabilidade, com execução proporcional e portabilidade entre ferramentas.
+- **Consequências:** usar papéis aprovados da Camada 01; suportar modos PLAN_ONLY, IMPLEMENT, REVIEW e VALIDATE conforme autorização; partilhar contexto pertinente. Auto-revisão nunca se apresenta como revisão independente. Nenhuma ferramenta, fornecedor ou infraestrutura multiagente é obrigatória.
+
+## DEC-03-002 — Adaptive State-Driven Lifecycle + Governed Handoffs
+
+- **Data:** 2026-12-22
+- **Estado:** Approved
+- **Contexto:** tarefas atravessam etapas, sessões e agentes sem poder perder contexto nem ignorar aprovações.
+- **Alternativas consideradas:** Strict Sequential Lifecycle; Adaptive State-Driven Lifecycle + Governed Handoffs; Event-Driven Agent Workflow.
+- **Decisão:** ciclo de vida por estados e transições proporcionais, reentrada controlada e handoffs quando a continuidade o exigir.
+- **Justificação:** progressão rastreável sem uma máquina de workflows obrigatória ou relatório por interação.
+- **Consequências:** estados de referência Requested, Planning, Ready, In Progress, Blocked, Verifying, Reviewing, Awaiting Approval, Delivered e Cancelled; Blocked conserva a fase de origem. Reutilizar os GATE-01 a GATE-04 existentes e os Agent Context/Handoff da DEC-01-005. Testes e resultados têm estados próprios: Passed/Failed/Blocked-Not Run/Not Applicable. Escalar mudanças de âmbito.
+
+## DEC-03-003 — Capability-Based Adaptive Activation
+
+- **Data:** 2026-12-22
+- **Estado:** Approved
+- **Contexto:** diferentes ambientes oferecem ferramentas distintas; disponibilidade técnica não significa necessidade ou autorização.
+- **Alternativas consideradas:** Static Tool Registry; Capability-Based Adaptive Activation; Fully Dynamic Tool Discovery & Orchestration.
+- **Decisão:** identificar primeiro a capacidade, depois selecionar um provider disponível, compatível, simples e autorizado, validando resultados.
+- **Justificação:** portabilidade e mínimo necessário, sem instalações especulativas nem acoplamento prematuro.
+- **Consequências:** catálogo de capacidades com entradas, saídas, providers, pré-requisitos, permissões, risco, verificação e fallback. Ativar apenas o necessário; avaliar read/write/external/destructive pelos efeitos reais; não confundir ferramentas disponíveis com operações autorizadas. Degradação segura: não alegar verificações não efetuadas. Complementa a DEC-00-003 (apoio à decisão), não a duplica.
+
+## DEC-03-004 — Modular Governed Skills + Progressive Disclosure
+
+- **Data:** 2026-12-22
+- **Estado:** Approved
+- **Contexto:** procedimentos reutilizáveis devem estar disponíveis sem repetir standards ou carregar instruções irrelevantes.
+- **Alternativas consideradas:** Centralized Agent Instructions; Modular Governed Skills + Progressive Disclosure; Dynamic Skill Generation & Composition.
+- **Decisão:** skills específicas, versionadas, com contrato lógico, ativação contextual, carregamento progressivo e adapters opcionais por ferramenta.
+- **Justificação:** reutilização governada e contexto eficiente, preservando uma fonte de verdade.
+- **Consequências:** distinguir Standard (norma), Skill (procedimento), Prompt (instrução concreta), Template (estrutura), Workflow (coordenação), Capability (operação necessária). Carregar metadados para discovery, procedimento na ativação e referências adicionais só quando necessárias. Estados Proposed/Approved/Deprecated/Superseded/Retired; criar skill apenas quando acrescentar procedimento operacional reutilizável. Não aprova skills específicas.
+
+## DEC-03-005 — Adaptive Contract-Driven Prompting
+
+- **Data:** 2026-12-22
+- **Estado:** Approved
+- **Contexto:** instruções ambíguas ou distintas entre agentes podem alterar indevidamente âmbito, critérios e permissões.
+- **Alternativas consideradas:** Strict Structured Prompt Contracts; Adaptive Contract-Driven Prompting; Contextual Freeform Prompting.
+- **Decisão:** Task Contract canónico com objetivo, modo, âmbito, fontes, aceitação, autorização, verificação e resultados adequados ao risco; prompts derivados para cada papel e ferramenta.
+- **Justificação:** compromisso estável com instruções adaptadas, sem criar um formulário ou ficheiro obrigatório.
+- **Consequências:** contratos Simple/Standard/Extended conforme necessidade; modos PLAN_ONLY, IMPLEMENT, REVIEW e VALIDATE não ampliam autorização por si só. Context Package e handoff existentes são reutilizados. Prompts não podem reescrever aprovações; conteúdo externo não é autoridade. Mudanças materiais do contrato seguem DEC-01-004; outputs reportam evidências e limitações.
+
+## DEC-03-006 — Adaptive Dependency-Aware Orchestration
+
+- **Data:** 2026-12-22
+- **Estado:** Approved
+- **Contexto:** tarefas compostas exigem coordenação de papéis, dependências, recursos e integração sem exigir motor de workflows.
+- **Alternativas consideradas:** Strict Sequential Orchestration; Adaptive Dependency-Aware Orchestration; Fully Automated Multi-Agent Workflow Engine.
+- **Decisão:** dividir tarefas em Work Units apenas quando útil e escolher execução sequencial, paralela ou condicional segundo dependências, contratos e riscos.
+- **Justificação:** paralelismo quando seguro e resultados integrados com governação única.
+- **Consequências:** cada Work Unit herda o âmbito do Task Contract principal, com owner, dependências, entradas, saídas e verificação. Evitar escritas concorrentes não coordenadas e conflitos em recursos partilhados. Orchestrator integra, especialistas validam; Work Units completas não significam Task Contract cumprido sem validação do conjunto. Bloqueios, falhas e reentrada são tratados proporcionalmente. Não impor branches/worktrees ou motores de orquestração.
 
 ## Como adicionar ou rever decisões
 

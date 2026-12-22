@@ -4,7 +4,7 @@
 
 Playbook pessoal e público para orientar o desenvolvimento de software assistido por agentes de IA. Reúne decisões, processos, standards, toolboxes, templates e verificações para produzir soluções adequadas ao problema, com código sustentável e consistência de UI/UX.
 
-**Estado:** Camadas 00, 01 e 02 aprovadas (20 decisões). Camadas 03–04 em planeamento.  
+**Estado:** Camadas 00, 01 e 02 aprovadas; Camada 03 em planeamento com **6/7 decisões aprovadas** (26 decisões Approved no total). Camada 04 pendente.  
 **Idioma de referência:** português de Portugal (pt-PT); nomes técnicos e identificadores podem estar em inglês.
 
 ## Objetivo
@@ -25,10 +25,10 @@ Este repositório documenta **como trabalhar**. Cada projeto mantém a sua próp
 | 00 — Project Discovery & Interview | Entrevista, toolbox, complexidade, documentação e gates | **Aprovada** |
 | 01 — Engineering Governance | Papéis especializados, autonomia, hierarquia, mudanças, contexto e gates | **Aprovada** |
 | 02 — Engineering & Design Standards | Engenharia, arquitetura, perfis, dados, segurança, UI/UX e qualidade | **Aprovada** |
-| 03 — Agent Toolbox & Workflows | Skills, prompts e processos de execução | Por discutir |
+| 03 — Agent Toolbox & Workflows | Execução híbrida, lifecycle, capacidades, skills, contratos e orquestração | **6/7 aprovadas; 03.7 pendente** |
 | 04 — Quality Assurance & Delivery | Verificações técnicas, revisões e entrega | Por discutir |
 
-Ver [ROADMAP.md](ROADMAP.md), [Camada 00](playbook/00-project-discovery.md), [Camada 01](playbook/01-engineering-governance.md) e [Camada 02](playbook/02-engineering-design-standards.md).
+Ver [ROADMAP.md](ROADMAP.md), [Camada 00](playbook/00-project-discovery.md), [Camada 01](playbook/01-engineering-governance.md) , [Camada 02](playbook/02-engineering-design-standards.md) e [Camada 03](playbook/03-agent-toolbox-workflows.md).
 
 ## Começar um projeto com este Playbook
 
@@ -62,7 +62,8 @@ Decisões aprovadas: [DECISIONS.md](decisions/DECISIONS.md). Uma decisão só mu
 ├── playbook/
 │   ├── 00-project-discovery.md
 │   ├── 01-engineering-governance.md
-│   └── 02-engineering-design-standards.md
+│   ├── 02-engineering-design-standards.md
+│   └── 03-agent-toolbox-workflows.md
 ├── decisions/
 │   └── DECISIONS.md
 ├── standards/
@@ -77,7 +78,13 @@ Decisões aprovadas: [DECISIONS.md](decisions/DECISIONS.md). Uma decisão só mu
 └── templates/
     ├── project-brief.md
     ├── requirements.md
-    └── decision-record.md
+    ├── decision-record.md
+    ├── agent-context.md
+    ├── agent-handoff.md
+    ├── technology-profile.md
+    ├── task-contract.md
+    ├── skill-definition.md
+    └── workflow-plan.md
 ```
 
 ## Governação dos agentes
@@ -87,6 +94,10 @@ A [Camada 01](playbook/01-engineering-governance.md) define agentes especializad
 ## Standards de engenharia
 
 A [Camada 02](playbook/02-engineering-design-standards.md) define os princípios comuns de desenvolvimento, a seleção de arquitetura, perfis tecnológicos, contratos, segurança, design e qualidade. Consultar o [catálogo de standards](standards/README.md) e aplicar apenas os controlos relevantes da [checklist de engenharia](checklists/engineering.md). O [template de perfil tecnológico](templates/technology-profile.md) não implica aprovação de uma stack ou versão concreta.
+
+## Execução de agentes e workflows
+
+A [Camada 03](playbook/03-agent-toolbox-workflows.md) descreve o modelo híbrido de papéis, lifecycle, ativação operacional de capacidades, skills modulares, Task Contracts e coordenação por dependências. Consultar a [Toolbox](toolboxes/README.md) para distinguir **apoio à decisão** de **capacidades de execução**. Os [templates Task Contract](templates/task-contract.md), [Skill Definition](templates/skill-definition.md) e [Workflow Plan](templates/workflow-plan.md) são opcionais e adaptativos. **03.7 (Workflow Verification) permanece por aprovar**; não utilizar os controlos propostos como standards oficiais.
 
 ## Princípios
 

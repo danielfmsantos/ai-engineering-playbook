@@ -10,6 +10,7 @@
 4. Inspecionar o conteúdo existente, evitando duplicações e instruções contraditórias.
 5. Aplicar a [governação da Camada 01](playbook/01-engineering-governance.md): respeitar o papel, a autonomia e o âmbito autorizado; usar handoff e checklist apenas quando relevantes.
 6. Consultar a [Camada 02](playbook/02-engineering-design-standards.md), ativar apenas os standards de engenharia pertinentes e registar as verificações efetuadas conforme a [checklist](checklists/engineering.md).
+7. Em execução autorizada, aplicar as decisões **03.1–03.6** da [Camada 03](playbook/03-agent-toolbox-workflows.md): contrato da tarefa, capacidades mínimas, skills relevantes, dependências e handoffs quando necessários. **03.7 continua pendente.**
 
 ## Regras permanentes
 
@@ -34,5 +35,6 @@
 - Para a Camada 00, seguir [playbook/00-project-discovery.md](playbook/00-project-discovery.md).
 - Para a Camada 01, seguir [playbook/01-engineering-governance.md](playbook/01-engineering-governance.md) e a [checklist](checklists/governance.md).
 - Para a Camada 02, seguir [playbook/02-engineering-design-standards.md](playbook/02-engineering-design-standards.md), o [catálogo](standards/README.md) e os controlos técnicos aplicáveis.
+- Para a Camada 03, seguir as decisões aprovadas em [playbook/03-agent-toolbox-workflows.md](playbook/03-agent-toolbox-workflows.md), reutilizando os [templates de contexto](templates/agent-context.md) e [handoff](templates/agent-handoff.md). Task Contract, Skill Definition e Workflow Plan são templates opcionais, não exigências de ficheiros por tarefa.
 
-Os perfis concretos de linguagens/frameworks, a execução de skills, workflows e os mecanismos de CI/CD das Camadas 03–04 continuam **pendentes de definição ou aprovação**. Não os tratar como regras já estabelecidas. O processo de governação do Playbook não se sobrepõe às regras superiores da plataforma ou da ferramenta.
+Perfis tecnológicos e skills concretas, adapters de ferramentas e infraestrutura de orquestração não ficam aprovados por estes modelos; a **DEC-03-007** e a Camada 04 continuam pendentes. Não antecipar controlos WF-*, mecanismos de CI/CD ou gates adicionais. O processo de governação do Playbook não se sobrepõe às regras superiores da plataforma ou da ferramenta.
