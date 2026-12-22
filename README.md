@@ -4,7 +4,7 @@
 
 Playbook pessoal e público para orientar o desenvolvimento de software assistido por agentes de IA. Reúne decisões, processos, standards, toolboxes, templates e verificações para produzir soluções adequadas ao problema, com código sustentável e consistência de UI/UX.
 
-**Estado:** Camadas 00, 01 e 02 aprovadas; Camada 03 em planeamento com **6/7 decisões aprovadas** (26 decisões Approved no total). Camada 04 pendente.  
+**Estado:** Camadas 00, 01 e 02 aprovadas; Camada 03 aprovada **7/7** (27 decisões Approved no total). Camada 04 pendente.  
 **Idioma de referência:** português de Portugal (pt-PT); nomes técnicos e identificadores podem estar em inglês.
 
 ## Objetivo
@@ -25,10 +25,10 @@ Este repositório documenta **como trabalhar**. Cada projeto mantém a sua próp
 | 00 — Project Discovery & Interview | Entrevista, toolbox, complexidade, documentação e gates | **Aprovada** |
 | 01 — Engineering Governance | Papéis especializados, autonomia, hierarquia, mudanças, contexto e gates | **Aprovada** |
 | 02 — Engineering & Design Standards | Engenharia, arquitetura, perfis, dados, segurança, UI/UX e qualidade | **Aprovada** |
-| 03 — Agent Toolbox & Workflows | Execução híbrida, lifecycle, capacidades, skills, contratos e orquestração | **6/7 aprovadas; 03.7 pendente** |
+| 03 — Agent Toolbox & Workflows | Execução híbrida, lifecycle, capacidades, skills, contratos e orquestração | **Aprovada — 7/7** |
 | 04 — Quality Assurance & Delivery | Verificações técnicas, revisões e entrega | Por discutir |
 
-Ver [ROADMAP.md](ROADMAP.md), [Camada 00](playbook/00-project-discovery.md), [Camada 01](playbook/01-engineering-governance.md) , [Camada 02](playbook/02-engineering-design-standards.md) e [Camada 03](playbook/03-agent-toolbox-workflows.md).
+Ver [ROADMAP.md](ROADMAP.md), [Camada 00](playbook/00-project-discovery.md), [Camada 01](playbook/01-engineering-governance.md), [Camada 02](playbook/02-engineering-design-standards.md) e [Camada 03](playbook/03-agent-toolbox-workflows.md).
 
 ## Começar um projeto com este Playbook
 
@@ -74,7 +74,8 @@ Decisões aprovadas: [DECISIONS.md](decisions/DECISIONS.md). Uma decisão só mu
 │   ├── project-start.md
 │   ├── discovery-complete.md
 │   ├── governance.md
-│   └── engineering.md
+│   ├── engineering.md
+│   └── workflow.md
 └── templates/
     ├── project-brief.md
     ├── requirements.md
@@ -97,7 +98,7 @@ A [Camada 02](playbook/02-engineering-design-standards.md) define os princípios
 
 ## Execução de agentes e workflows
 
-A [Camada 03](playbook/03-agent-toolbox-workflows.md) descreve o modelo híbrido de papéis, lifecycle, ativação operacional de capacidades, skills modulares, Task Contracts e coordenação por dependências. Consultar a [Toolbox](toolboxes/README.md) para distinguir **apoio à decisão** de **capacidades de execução**. Os [templates Task Contract](templates/task-contract.md), [Skill Definition](templates/skill-definition.md) e [Workflow Plan](templates/workflow-plan.md) são opcionais e adaptativos. **03.7 (Workflow Verification) permanece por aprovar**; não utilizar os controlos propostos como standards oficiais.
+A [Camada 03](playbook/03-agent-toolbox-workflows.md) descreve o modelo híbrido de papéis, lifecycle, ativação operacional de capacidades, skills modulares, Task Contracts e coordenação por dependências. Consultar a [Toolbox](toolboxes/README.md) para distinguir **apoio à decisão** de **capacidades de execução**. Os [templates Task Contract](templates/task-contract.md), [Skill Definition](templates/skill-definition.md) e [Workflow Plan](templates/workflow-plan.md) são opcionais e adaptativos. A [checklist de workflow](checklists/workflow.md) aplica os controlos `WF-*` selecionados por relevância, reutilizando evidências de `GOV-*` e `ENG-*` e os mesmos quatro gates.
 
 ## Princípios
 

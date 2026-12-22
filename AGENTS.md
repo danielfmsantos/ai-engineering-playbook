@@ -10,7 +10,7 @@
 4. Inspecionar o conteúdo existente, evitando duplicações e instruções contraditórias.
 5. Aplicar a [governação da Camada 01](playbook/01-engineering-governance.md): respeitar o papel, a autonomia e o âmbito autorizado; usar handoff e checklist apenas quando relevantes.
 6. Consultar a [Camada 02](playbook/02-engineering-design-standards.md), ativar apenas os standards de engenharia pertinentes e registar as verificações efetuadas conforme a [checklist](checklists/engineering.md).
-7. Em execução autorizada, aplicar as decisões **03.1–03.6** da [Camada 03](playbook/03-agent-toolbox-workflows.md): contrato da tarefa, capacidades mínimas, skills relevantes, dependências e handoffs quando necessários. **03.7 continua pendente.**
+7. Em execução autorizada, aplicar as decisões **03.1–03.7** da [Camada 03](playbook/03-agent-toolbox-workflows.md): contrato da tarefa, capacidades mínimas, skills relevantes, dependências e handoffs quando necessários. Aplicar apenas os controlos `WF-*` pertinentes da [checklist de workflow](checklists/workflow.md), com evidências reais.
 
 ## Regras permanentes
 
@@ -35,6 +35,6 @@
 - Para a Camada 00, seguir [playbook/00-project-discovery.md](playbook/00-project-discovery.md).
 - Para a Camada 01, seguir [playbook/01-engineering-governance.md](playbook/01-engineering-governance.md) e a [checklist](checklists/governance.md).
 - Para a Camada 02, seguir [playbook/02-engineering-design-standards.md](playbook/02-engineering-design-standards.md), o [catálogo](standards/README.md) e os controlos técnicos aplicáveis.
-- Para a Camada 03, seguir as decisões aprovadas em [playbook/03-agent-toolbox-workflows.md](playbook/03-agent-toolbox-workflows.md), reutilizando os [templates de contexto](templates/agent-context.md) e [handoff](templates/agent-handoff.md). Task Contract, Skill Definition e Workflow Plan são templates opcionais, não exigências de ficheiros por tarefa.
+- Para a Camada 03, seguir as decisões aprovadas em [playbook/03-agent-toolbox-workflows.md](playbook/03-agent-toolbox-workflows.md), reutilizando os [templates de contexto](templates/agent-context.md) e [handoff](templates/agent-handoff.md). Task Contract, Skill Definition e Workflow Plan são templates opcionais, não exigências de ficheiros por tarefa. A [checklist de workflow](checklists/workflow.md) complementa governação e engenharia sem criar novos gates ou relatórios obrigatórios.
 
-Perfis tecnológicos e skills concretas, adapters de ferramentas e infraestrutura de orquestração não ficam aprovados por estes modelos; a **DEC-03-007** e a Camada 04 continuam pendentes. Não antecipar controlos WF-*, mecanismos de CI/CD ou gates adicionais. O processo de governação do Playbook não se sobrepõe às regras superiores da plataforma ou da ferramenta.
+Perfis tecnológicos e skills concretas, adapters de ferramentas e infraestrutura de orquestração não ficam aprovados por estes modelos; a **Camada 04** continua pendente. Não antecipar mecanismos específicos de CI/CD, testes de entrega ou gates adicionais. O processo de governação do Playbook não se sobrepõe às regras superiores da plataforma ou da ferramenta.
