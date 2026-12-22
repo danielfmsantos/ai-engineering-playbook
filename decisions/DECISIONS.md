@@ -1,6 +1,6 @@
 # Registo de decisões — AI Engineering Playbook
 
-**Estado:** 26 decisões `Approved`: Camada 00 (6), Camada 01 (6), Camada 02 (8) e Camada 03 (6 de 7). **DEC-03-007 continua por aprovar**. Camada 04 pendente.
+**Estado:** 27 decisões `Approved`: Camada 00 (6), Camada 01 (6), Camada 02 (8) e Camada 03 (7 de 7). Camada 04 pendente.
 
 ## Índice
 
@@ -32,6 +32,7 @@
 | DEC-03-004 | Skills | Modular Governed Skills + Progressive Disclosure | Approved |
 | DEC-03-005 | Task Contract | Adaptive Contract-Driven Prompting | Approved |
 | DEC-03-006 | Orquestração | Adaptive Dependency-Aware Orchestration | Approved |
+| DEC-03-007 | Verificação operacional | Adaptive Evidence-Based Workflow Verification | Approved |
 
 ## DEC-00-001 — Hybrid Interview
 
@@ -292,6 +293,18 @@
 - **Decisão:** dividir tarefas em Work Units apenas quando útil e escolher execução sequencial, paralela ou condicional segundo dependências, contratos e riscos.
 - **Justificação:** paralelismo quando seguro e resultados integrados com governação única.
 - **Consequências:** cada Work Unit herda o âmbito do Task Contract principal, com owner, dependências, entradas, saídas e verificação. Evitar escritas concorrentes não coordenadas e conflitos em recursos partilhados. Orchestrator integra, especialistas validam; Work Units completas não significam Task Contract cumprido sem validação do conjunto. Bloqueios, falhas e reentrada são tratados proporcionalmente. Não impor branches/worktrees ou motores de orquestração.
+
+## DEC-03-007 — Adaptive Evidence-Based Workflow Verification
+
+- **Data:** 2026-12-22
+- **Estado:** Approved
+- **Contexto:** a conformidade do resultado técnico não garante que os agentes tenham cumprido o Task Contract, os handoffs, as dependências e as autorizações durante a execução.
+- **Alternativas consideradas:** Strict Workflow Compliance; Adaptive Evidence-Based Workflow Verification; Outcome-Only Workflow Validation.
+- **Decisão:** adotar **verificação operacional baseada em evidências**, usando controlos `WF-*` selecionados por aplicabilidade e risco; integrar resultados nos `GATE-01` a `GATE-04` já existentes, sem criar um segundo sistema de governação.
+- **Justificação:** rastreabilidade do processo e dos resultados, proporcional à tarefa e sem duplicar controlos `GOV-*` ou `ENG-*`.
+- **Consequências:** checklist canónica `checklists/workflow.md` com `WF-001..012`; cada controlo aplicável identifica fonte, severidade, método, owner, evidência real e estado `Passed`, `Failed`, `Blocked/Not Run` ou `Not Applicable`. Verificações não executadas não são `Passed`; falhas bloqueantes impedem o gate correspondente, salvo exceção expressamente permitida e autorizada. Reutilizar evidência existente, documentar bloqueios e escalamentos materiais, minimizar logs sensíveis e evitar relatório autónomo por defeito.
+- **Distinção de responsabilidades:** `GOV-*` verifica autoridade e governação; `ENG-*` avalia qualidade técnica; `WF-*` avalia a execução operacional e referencia evidências existentes. Revisões independentes exigem revisor realmente separado quando aplicável.
+- **Princípio:** Verify the workflow. Preserve the contract. Trace the evidence. Govern without duplication.
 
 ## Como adicionar ou rever decisões
 

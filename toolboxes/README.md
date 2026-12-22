@@ -65,9 +65,9 @@ Categorias são **possibilidades**, não ferramentas a instalar, nem acesso pres
 
 ### Capability Contract — campos
 
-\`Capability ID\`, \`Purpose\`, \`Inputs\`, \`Outputs\`, \`Providers\`, \`Prerequisites\`, \`Permissions\`, \`Risk Level\`, \`Verification\` e \`Fallback\`. Adaptar extensão ao contexto; não é necessário um documento individual por capacidade.
+`Capability ID`, `Purpose`, `Inputs`, `Outputs`, `Providers`, `Prerequisites`, `Permissions`, `Risk Level`, `Verification` e `Fallback`. Adaptar extensão ao contexto; não é necessário um documento individual por capacidade.
 
-**Exemplo conceptual — \`CAP-REPO-READ\`**: inspecionar ficheiros e histórico de um repositório, com provider Git local ou conector disponível; acesso read-only autorizado; confirmar branch/commit e conteúdo efetivamente consultado. Provider indisponível implica fallback seguro ou limitação declarada, não resultado inventado.
+**Exemplo conceptual — `CAP-REPO-READ`**: inspecionar ficheiros e histórico de um repositório, com provider Git local ou conector disponível; acesso read-only autorizado; confirmar branch/commit e conteúdo efetivamente consultado. Provider indisponível implica fallback seguro ou limitação declarada, não resultado inventado.
 
 ### Regras de seleção
 
