@@ -8,7 +8,7 @@ Este roadmap distingue o que está **aprovado** do que está apenas **previsto p
 | 01 — Engineering Governance | 01.1 Specialized Agents; 01.2 Bounded Autonomy; 01.3 Hierarquia de instruções; 01.4 Change Control; 01.5 Context & Handoff; 01.6 Distributed Verification | **6/6 aprovados** |
 | 02 — Engineering & Design Standards | 02.1 Universal Core; 02.2 Adaptive Architecture; 02.3 Technology Profiles; 02.4 Data; 02.5 Security; 02.6 UI/UX; 02.7 Quality; 02.8 Compliance | **8/8 aprovados** |
 | 03 — Agent Toolbox & Workflows | 03.1 Hybrid Role-Based; 03.2 Adaptive Lifecycle; 03.3 Capability Activation; 03.4 Governed Skills; 03.5 Task Contract; 03.6 Dependency-Aware Orchestration; 03.7 Workflow Verification | **7/7 aprovados** |
-| 04 — Quality Assurance & Delivery | Gates técnicos, CI, revisão de código, validação visual e release | **Pendente** |
+| 04 — Quality Assurance & Delivery | 04.1 Risk-Based Validation; 04.2 Code Review; 04.3 Quality Automation; 04.4 CI/CD & Environments; 04.5 Release Governance; 04.6 Regression & Recovery; 04.7 Delivery Assurance | **7/7 aprovados** |
 
 ## Política de evolução
 
@@ -21,6 +21,6 @@ Este roadmap distingue o que está **aprovado** do que está apenas **previsto p
 
 ## Próxima discussão
 
-**Camada 04 — Quality Assurance & Delivery**: planear e aprovar, uma secção de cada vez, as práticas de testes, revisão, automação, CI/CD e entrega aplicáveis. Reutilizar os quatro gates já aprovados e não antecipar standards da Camada 04.
+**Auditoria transversal às Camadas 00–04**: após a integração desta documentação, examinar instruções para agentes, sobreposições e lacunas de implementação. Em seguida, validar o Playbook num **projeto-piloto pequeno**, registando apenas melhorias demonstradas pela experiência.
 
-Não há implementação de standards ainda não aprovados.
+A aprovação das decisões **não constitui prova de execução prática** nem autoriza introduzir ferramentas ou standards específicos sem necessidade.

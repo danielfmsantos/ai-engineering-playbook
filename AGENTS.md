@@ -11,6 +11,7 @@
 5. Aplicar a [governação da Camada 01](playbook/01-engineering-governance.md): respeitar o papel, a autonomia e o âmbito autorizado; usar handoff e checklist apenas quando relevantes.
 6. Consultar a [Camada 02](playbook/02-engineering-design-standards.md), ativar apenas os standards de engenharia pertinentes e registar as verificações efetuadas conforme a [checklist](checklists/engineering.md).
 7. Em execução autorizada, aplicar as decisões **03.1–03.7** da [Camada 03](playbook/03-agent-toolbox-workflows.md): contrato da tarefa, capacidades mínimas, skills relevantes, dependências e handoffs quando necessários. Aplicar apenas os controlos `WF-*` pertinentes da [checklist de workflow](checklists/workflow.md), com evidências reais.
+8. Aplicar a [Camada 04](playbook/04-quality-assurance-delivery.md) apenas onde relevante: estratégia de validação, revisão, checks automáticos, CI/CD, release, recuperação e consolidação das evidências; **não pressupor ferramentas, ambientes ou deploy obrigatórios**.
 
 ## Regras permanentes
 
@@ -36,5 +37,6 @@
 - Para a Camada 01, seguir [playbook/01-engineering-governance.md](playbook/01-engineering-governance.md) e a [checklist](checklists/governance.md).
 - Para a Camada 02, seguir [playbook/02-engineering-design-standards.md](playbook/02-engineering-design-standards.md), o [catálogo](standards/README.md) e os controlos técnicos aplicáveis.
 - Para a Camada 03, seguir as decisões aprovadas em [playbook/03-agent-toolbox-workflows.md](playbook/03-agent-toolbox-workflows.md), reutilizando os [templates de contexto](templates/agent-context.md) e [handoff](templates/agent-handoff.md). Task Contract, Skill Definition e Workflow Plan são templates opcionais, não exigências de ficheiros por tarefa. A [checklist de workflow](checklists/workflow.md) complementa governação e engenharia sem criar novos gates ou relatórios obrigatórios.
+- Para a Camada 04, seguir [playbook/04-quality-assurance-delivery.md](playbook/04-quality-assurance-delivery.md): distinguir Self-Check, checks automáticos e revisão independente; evidência ligada à revisão real; GATE-04 autoriza a entrega **antes** da operação, e a verificação posterior confirma o resultado sem criar outro gate. Não alterar configuração/artefactos silenciosamente apenas para passar checks.
 
-Perfis tecnológicos e skills concretas, adapters de ferramentas e infraestrutura de orquestração não ficam aprovados por estes modelos; a **Camada 04** continua pendente. Não antecipar mecanismos específicos de CI/CD, testes de entrega ou gates adicionais. O processo de governação do Playbook não se sobrepõe às regras superiores da plataforma ou da ferramenta.
+Perfis tecnológicos, skills concretas, adapters de ferramentas, runners, CI/CD e infraestrutura de orquestração **não são automaticamente adotados** por estes modelos. A auditoria transversal e o projeto-piloto ainda não foram realizados. Não adicionar gates ou controlos de compliance duplicados. O processo de governação do Playbook não se sobrepõe às regras superiores da plataforma ou da ferramenta.

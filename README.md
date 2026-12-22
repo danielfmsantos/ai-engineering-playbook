@@ -4,7 +4,7 @@
 
 Playbook pessoal e público para orientar o desenvolvimento de software assistido por agentes de IA. Reúne decisões, processos, standards, toolboxes, templates e verificações para produzir soluções adequadas ao problema, com código sustentável e consistência de UI/UX.
 
-**Estado:** Camadas 00, 01 e 02 aprovadas; Camada 03 aprovada **7/7** (27 decisões Approved no total). Camada 04 pendente.  
+**Estado:** Camadas 00–04 aprovadas (**34 decisões Approved**). Auditoria transversal e validação num projeto-piloto ainda por realizar.  
 **Idioma de referência:** português de Portugal (pt-PT); nomes técnicos e identificadores podem estar em inglês.
 
 ## Objetivo
@@ -26,9 +26,9 @@ Este repositório documenta **como trabalhar**. Cada projeto mantém a sua próp
 | 01 — Engineering Governance | Papéis especializados, autonomia, hierarquia, mudanças, contexto e gates | **Aprovada** |
 | 02 — Engineering & Design Standards | Engenharia, arquitetura, perfis, dados, segurança, UI/UX e qualidade | **Aprovada** |
 | 03 — Agent Toolbox & Workflows | Execução híbrida, lifecycle, capacidades, skills, contratos e orquestração | **Aprovada — 7/7** |
-| 04 — Quality Assurance & Delivery | Verificações técnicas, revisões e entrega | Por discutir |
+| 04 — Quality Assurance & Delivery | Testes, revisão, automação, CI/CD, releases, recuperação e garantia de entrega | **Aprovada — 7/7** |
 
-Ver [ROADMAP.md](ROADMAP.md), [Camada 00](playbook/00-project-discovery.md), [Camada 01](playbook/01-engineering-governance.md), [Camada 02](playbook/02-engineering-design-standards.md) e [Camada 03](playbook/03-agent-toolbox-workflows.md).
+Ver [ROADMAP.md](ROADMAP.md), [Camada 00](playbook/00-project-discovery.md), [Camada 01](playbook/01-engineering-governance.md), [Camada 02](playbook/02-engineering-design-standards.md) , [Camada 03](playbook/03-agent-toolbox-workflows.md) e [Camada 04](playbook/04-quality-assurance-delivery.md).
 
 ## Começar um projeto com este Playbook
 
@@ -63,7 +63,8 @@ Decisões aprovadas: [DECISIONS.md](decisions/DECISIONS.md). Uma decisão só mu
 │   ├── 00-project-discovery.md
 │   ├── 01-engineering-governance.md
 │   ├── 02-engineering-design-standards.md
-│   └── 03-agent-toolbox-workflows.md
+│   ├── 03-agent-toolbox-workflows.md
+│   └── 04-quality-assurance-delivery.md
 ├── decisions/
 │   └── DECISIONS.md
 ├── standards/
@@ -99,6 +100,10 @@ A [Camada 02](playbook/02-engineering-design-standards.md) define os princípios
 ## Execução de agentes e workflows
 
 A [Camada 03](playbook/03-agent-toolbox-workflows.md) descreve o modelo híbrido de papéis, lifecycle, ativação operacional de capacidades, skills modulares, Task Contracts e coordenação por dependências. Consultar a [Toolbox](toolboxes/README.md) para distinguir **apoio à decisão** de **capacidades de execução**. Os [templates Task Contract](templates/task-contract.md), [Skill Definition](templates/skill-definition.md) e [Workflow Plan](templates/workflow-plan.md) são opcionais e adaptativos. A [checklist de workflow](checklists/workflow.md) aplica os controlos `WF-*` selecionados por relevância, reutilizando evidências de `GOV-*` e `ENG-*` e os mesmos quatro gates.
+
+## Quality Assurance & Delivery
+
+A [Camada 04](playbook/04-quality-assurance-delivery.md) operacionaliza a estratégia de testes, a revisão proporcional ao risco, as verificações automáticas, os ambientes/CI/CD, as releases, a recuperação e a consolidação de evidências. Reutiliza as [checklists GOV](checklists/governance.md), [ENG](checklists/engineering.md) e [WF](checklists/workflow.md) e os **quatro gates existentes**, sem criar uma quarta checklist de compliance. CI/CD, cloud, ferramentas, ambientes múltiplos e formatos de relatório **não são obrigações universais**. A auditoria transversal às cinco camadas e a validação prática estão planeadas, não concluídas.
 
 ## Princípios
 
